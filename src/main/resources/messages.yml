@@ -1,0 +1,70 @@
+# EssentialsCore Messages Configuration
+# Supports both MiniMessage format AND legacy & color codes!
+# 
+# MiniMessage format:
+#   Colors: <red>, <green>, <yellow>, <blue>, <gold>, <gray>, <white>, etc.
+#   Formatting: <bold>, <italic>, <underline>, <strikethrough>
+#   Click events: <click:run_command:/command>Text</click>
+#   Hover text: <hover:show_text:'Hover text'>Text</hover>
+#
+# Legacy format (also supported):
+#   Colors: &c (red), &a (green), &e (yellow), &6 (gold), etc.
+#   Formatting: &l (bold), &o (italic), &n (underline), &m (strikethrough)
+#
+# Placeholders: {player}, {target}, {gamemode}, {item}, {count}
+
+prefix: "<gray>[<gold>EssentialsCore<gray>]<white> "
+
+# General Messages
+no-permission: "<red>You don't have permission to use this command!"
+player-only: "<red>This command can only be used by players!"
+player-not-found: "<red>Player '{player}' not found or is not online!"
+player-required: "<red>You must specify a player when running this from console!"
+
+# Gamemode Command
+gamemode-changed-self: "<green>Your gamemode has been changed to {gamemode}!"
+gamemode-changed-other: "<green>{target}'s gamemode has been changed to {gamemode}!"
+gamemode-invalid: "<red>Invalid gamemode! Use: survival, creative, adventure, or spectator"
+
+# God Mode Command
+god-enabled-self: "<green>God mode enabled! You are now invincible."
+god-disabled-self: "<red>God mode disabled! You are no longer invincible."
+god-enabled-other: "<green>God mode enabled for {target}!"
+god-disabled-other: "<red>God mode disabled for {target}!"
+
+# OpenInv Command
+openinv-opened: "<green>Opened {target}'s inventory!"
+openinv-self: "<red>You cannot open your own inventory!"
+
+# EnderChest Command
+enderchest-opened: "<green>Opened {target} ender chest!"
+
+# Fix Command
+fix-success: "<green>Item repaired successfully!"
+fix-all-success: "<green>Repaired {count} items successfully!"
+fix-no-item: "<red>You must be holding an item to repair!"
+fix-not-repairable: "<red>This item cannot be repaired!"
+fix-already-max: "<yellow>This item is already at full durability!"
+fix-no-items-repaired: "<yellow>No items needed repairing!"
+fix-usage: "<yellow>Usage: /fix [hand|all]"
+
+# TPA Command
+tpa-request-sent: "<green>Teleport request sent to {target}!"
+tpa-request-received: "<yellow>{player} wants to teleport to you. <green><click:run_command:/tpaccept>[Accept]</click> <red><click:run_command:/tpdeny>[Deny]</click>"
+tpa-no-request: "<red>You don't have any pending teleport requests!"
+tpa-request-expired: "<red>The teleport request has expired!"
+tpa-request-expired-sender: "<red>Your teleport request to {target} has expired!"
+tpa-accepted: "<green>Teleport request accepted! Teleporting {player} to you..."
+tpa-accepted-sender: "<green>{target} accepted your teleport request! Teleporting..."
+tpa-denied: "<red>Teleport request denied!"
+tpa-denied-sender: "<red>{target} denied your teleport request!"
+tpa-self: "<red>You cannot send a teleport request to yourself!"
+tpa-already-pending: "<red>You already have a pending request to this player!"
+
+# Trash Command
+trash-opened: "<green>Opened trash bin! Items will be deleted when closed."
+trash-title: "<red><bold>Trash Bin"
+
+# Admin Commands
+reload-success: "<green>Configuration and messages reloaded successfully!"
+reload-usage: "<yellow>Usage: /essentialscore reload"

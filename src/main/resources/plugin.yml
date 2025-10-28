@@ -1,0 +1,122 @@
+name: EssentialsCore
+version: '1.0'
+main: me.itzrenzo.EssentialsCore.EssentialsCore
+api-version: '1.21'
+authors: [ ItzRenzo ]
+
+commands:
+  gamemode:
+    description: Change a player's gamemode
+    usage: /gamemode <type> [player]
+    aliases: [gm]
+    permission: essentialscore.gamemode
+  
+  god:
+    description: Toggle god mode for a player
+    usage: /god [player]
+    permission: essentialscore.god
+  
+  openinv:
+    description: Open another player's inventory
+    usage: /openinv <player>
+    aliases: [oi, inv]
+    permission: essentialscore.openinv
+  
+  enderchest:
+    description: Open a player's ender chest
+    usage: /enderchest [player]
+    aliases: [ec, echest]
+    permission: essentialscore.enderchest
+  
+  fix:
+    description: Repair the item in your hand
+    usage: /fix [hand|all]
+    aliases: [repair]
+    permission: essentialscore.fix
+  
+  tpa:
+    description: Send a teleport request to a player
+    usage: /tpa <player>
+    permission: essentialscore.tpa
+  
+  tpaccept:
+    description: Accept a teleport request
+    usage: /tpaccept
+    permission: essentialscore.tpa
+  
+  tpdeny:
+    description: Deny a teleport request
+    usage: /tpdeny
+    permission: essentialscore.tpa
+  
+  trash:
+    description: Open a trash bin to dispose items
+    usage: /trash
+    aliases: [disposal, bin]
+    permission: essentialscore.trash
+  
+  essentialscore:
+    description: Main plugin command for administration
+    usage: /essentialscore <reload>
+    aliases: [ec, ecore]
+    permission: essentialscore.admin
+
+permissions:
+  essentialscore.*:
+    description: Grants access to all EssentialsCore commands
+    children:
+      essentialscore.gamemode: true
+      essentialscore.gamemode.others: true
+      essentialscore.god: true
+      essentialscore.god.others: true
+      essentialscore.openinv: true
+      essentialscore.enderchest: true
+      essentialscore.enderchest.others: true
+      essentialscore.fix: true
+      essentialscore.tpa: true
+      essentialscore.trash: true
+      essentialscore.admin: true
+  
+  essentialscore.admin:
+    description: Allows access to admin commands
+    default: op
+  
+  essentialscore.gamemode:
+    description: Allows changing own gamemode
+    default: op
+  
+  essentialscore.gamemode.others:
+    description: Allows changing other players' gamemode
+    default: op
+  
+  essentialscore.god:
+    description: Allows toggling own god mode
+    default: op
+  
+  essentialscore.god.others:
+    description: Allows toggling other players' god mode
+    default: op
+  
+  essentialscore.openinv:
+    description: Allows opening other players' inventories
+    default: op
+  
+  essentialscore.enderchest:
+    description: Allows opening own ender chest
+    default: true
+  
+  essentialscore.enderchest.others:
+    description: Allows opening other players' ender chests
+    default: op
+  
+  essentialscore.fix:
+    description: Allows repairing items
+    default: op
+  
+  essentialscore.tpa:
+    description: Allows sending and managing teleport requests
+    default: true
+  
+  essentialscore.trash:
+    description: Allows opening the trash bin
+    default: true

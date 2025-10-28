@@ -1,0 +1,7 @@
+# EssentialsCore Configuration
+
+# Plugin Settings
+settings:
+  # Teleport request timeout in seconds
+  tpa-timeout: 60
+
